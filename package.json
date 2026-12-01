@@ -23,7 +23,7 @@
     "knip:fix": "knip --config knip.config.ts --fix --fix-type files,exports,types --allow-remove-files -F --no-exit-code"
   },
   "devDependencies": {
-    "@cutting/oxc-config": "1.2.1",
+    "@cutting/oxc-config": "1.2.2",
     "eslint-plugin-simple-import-sort": "14.0.0",
     "jscpd": "^5.4.3",
     "knip": "^6.49.0",
