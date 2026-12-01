@@ -70,5 +70,6 @@ export * from './types';
 export * from './utils/cell.utils';
 export * from './utils/column.utils';
 export * from './utils/displayColumn.utils';
+export * from './utils/highlight.utils';
 export * from './utils/row.utils';
 export * from './utils/tanstack.helpers';
