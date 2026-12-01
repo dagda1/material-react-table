@@ -40,7 +40,13 @@
   "size-limit": [
     {
       "path": "dist/index.js",
-      "limit": "65 KB"
+      "limit": "30 KB",
+      "ignore": [
+        "@tanstack/match-sorter-utils",
+        "@tanstack/react-table",
+        "@tanstack/react-virtual",
+        "@tanstack/table-core"
+      ]
     }
   ],
   "engines": {

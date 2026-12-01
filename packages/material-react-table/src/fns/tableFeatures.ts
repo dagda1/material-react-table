@@ -1,6 +1,4 @@
 import {
-  cellSelectionFeature,
-  cellSpanningFeature,
   columnFacetingFeature,
   columnFilteringFeature,
   columnGroupingFeature,
@@ -66,8 +64,6 @@ const mrtFeature: TableFeature = {
 
 export const MRT_DefaultTableFeatures = tableFeatures({
   aggregationFns: MRT_AggregationFns,
-  cellSelectionFeature,
-  cellSpanningFeature,
   columnFacetingFeature,
   columnFilteringFeature,
   columnGroupingFeature,
@@ -96,7 +92,7 @@ export const MRT_DefaultTableFeatures = tableFeatures({
   sortFns: MRT_SortingFns,
 });
 
-export interface MRT_TableFeatures extends StockFeatures {
+export interface MRT_TableFeatures extends Omit<StockFeatures, 'cellSelectionFeature' | 'cellSpanningFeature'> {
   aggregationFns: CustomAggregationFns<MRT_TableFeatures, MRT_RowData>;
   filterFns: Record<string, FilterFn<MRT_TableFeatures, MRT_RowData>>;
   mrtFeature: TableFeature;
